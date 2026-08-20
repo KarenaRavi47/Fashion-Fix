@@ -92,6 +92,10 @@
     letter-spacing: 2px;
 }
 
+.cloth img{
+    border-radius: 20% 20% 0% 0%;
+}
+
 .cloth h6{
     text-transform: uppercase;
     word-spacing: 5px;

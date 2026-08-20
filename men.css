@@ -130,7 +130,7 @@
 .cloth img{
     max-width: 100%;
     max-height: 50%;
-    
+    border-radius: 20% 20% 0% 0%;
 }
 
 .cloth-content{
